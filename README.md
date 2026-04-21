@@ -12,3 +12,12 @@ This part was hands-on and taught us how the circuitry comes together to make th
 We were taught how to assemble the drone step by step and were provided assistance while doing it, too.
 
 Overall, this Hackathon was extremely successful; it went smoothly, participants were introduced to many new topics, and no major issues arose. 
+
+**Bill of Materials**
+4 Motors
+8 Propellers
+1 Lithium Battery
+1 Drone Base
+1 Batter Charger
+1 Flight Controller 
+
